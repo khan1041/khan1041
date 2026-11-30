@@ -4,7 +4,7 @@
 
 ### 👋 About Me
 - 🔭 Building full-stack web apps with **Next.js, TypeScript, Node.js & Prisma**
-- 🤖 Developing **AI Agents & Workflow Automations** using **n8n, OpenAI & GoHighLevel**
+- 🤖 Developing **AI Agents & Workflow Automations** using **n8n & GoHighLevel**
 - 🌱 Currently learning **Docker** & containerization
 - 📫 Reach me at: **shimulssk.121@gmail.com**
 
@@ -27,5 +27,5 @@
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
 **AI & Automation**
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![GoHighLevel](https://img.shields.io/badge/GoHighLevel-1E88E5?style=for-the-badge&logo=lightning&logoColor=white)
